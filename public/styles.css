@@ -1,0 +1,23 @@
+html,body{height:100%;margin:0;font-family:Segoe UI,Arial,Helvetica,sans-serif;background:#222;color:#eee}
+/* Layout */
+#app{height:100%;display:flex}
+#sidebar{width:260px;background:#111;padding:16px;border-right:1px solid #333;box-sizing:border-box}
+.brand{margin:0 0 12px 0;font-size:18px;color:#fff}
+#main{flex:1;display:flex;flex-direction:column}
+#toolbar{height:48px;display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-bottom:1px solid #333;background:linear-gradient(180deg,#1e1e1e,#151515)}
+#viewerWrap{position:relative;flex:1;overflow:auto}
+#viewer{padding:20px;display:flex;flex-direction:column;align-items:center;gap:20px;user-select:none}
+.pdf-page{box-shadow:0 2px 8px rgba(0,0,0,0.6);max-width:90vw;height:auto}
+/* prevent selection */
+*{ -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+
+#pdfList{display:flex;gap:8px;flex-wrap:wrap}
+.pdf-btn{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:6px;border:1px solid #222;background:#0f0f0f;color:#fff;cursor:pointer;margin-bottom:8px}
+.pdf-btn:hover{background:#1a73b8}
+
+#toolbar .left, #toolbar .right{display:flex;align-items:center;gap:8px}
+#toolbar button{background:#222;border:1px solid #333;color:#fff;padding:6px 8px;border-radius:4px;cursor:pointer}
+#pageIndicator{color:#ccc}
+
+#spinner{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.7);padding:12px 18px;border-radius:6px}
+.hidden{display:none}

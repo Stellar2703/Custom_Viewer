@@ -1,0 +1,15 @@
+{
+  "name": "it-infra-pdf-viewer",
+  "version": "1.0.0",
+  "description": "IT infra PDF viewer (kiosk mode) - view-only PDF viewer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pdfjs-dist": "^3.11.174"
+  }
+}
